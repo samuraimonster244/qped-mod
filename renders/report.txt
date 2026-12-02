@@ -1,0 +1,93 @@
+QPED - MOD offline checks
+PASS  host-reported latency is 0 samples (getLatencySamples = 0)
+PASS  tail length 0
+FAIL  Mix 0 clean CHORUS err 0.12445091 @44100 block 1
+FAIL  Mix 0 clean CHORUS err 0.12445091 @44100 block 64
+FAIL  Mix 0 clean CHORUS err 0.12445091 @44100 block 512
+FAIL  Mix 0 clean CHORUS err 0.12445909 @48000 block 1
+FAIL  Mix 0 clean CHORUS err 0.12445909 @48000 block 64
+FAIL  Mix 0 clean CHORUS err 0.12445909 @48000 block 512
+FAIL  Mix 0 clean CHORUS err 0.12450279 @96000 block 1
+FAIL  Mix 0 clean CHORUS err 0.12450279 @96000 block 64
+FAIL  Mix 0 clean CHORUS err 0.12450279 @96000 block 512
+FAIL  Mix 0 clean TAPE err 0.12445091 @44100 block 1
+FAIL  Mix 0 clean TAPE err 0.12445091 @44100 block 64
+FAIL  Mix 0 clean TAPE err 0.12445091 @44100 block 512
+FAIL  Mix 0 clean TAPE err 0.12445909 @48000 block 1
+FAIL  Mix 0 clean TAPE err 0.12445909 @48000 block 64
+FAIL  Mix 0 clean TAPE err 0.12445909 @48000 block 512
+FAIL  Mix 0 clean TAPE err 0.12450279 @96000 block 1
+FAIL  Mix 0 clean TAPE err 0.12450279 @96000 block 64
+FAIL  Mix 0 clean TAPE err 0.12450279 @96000 block 512
+FAIL  Mix 0 clean WIDEN err 0.12367485 @44100 block 1
+FAIL  Mix 0 clean WIDEN err 0.12367485 @44100 block 64
+FAIL  Mix 0 clean WIDEN err 0.12367485 @44100 block 512
+FAIL  Mix 0 clean WIDEN err 0.12368122 @48000 block 1
+FAIL  Mix 0 clean WIDEN err 0.12368122 @48000 block 64
+FAIL  Mix 0 clean WIDEN err 0.12368122 @48000 block 512
+FAIL  Mix 0 clean WIDEN err 0.12372465 @96000 block 1
+FAIL  Mix 0 clean WIDEN err 0.12372465 @96000 block 64
+FAIL  Mix 0 clean WIDEN err 0.12372465 @96000 block 512
+FAIL  Mix 0 clean PHASE err 0.12414552 @44100 block 1
+FAIL  Mix 0 clean PHASE err 0.12414552 @44100 block 64
+FAIL  Mix 0 clean PHASE err 0.12414552 @44100 block 512
+FAIL  Mix 0 clean PHASE err 0.12415171 @48000 block 1
+FAIL  Mix 0 clean PHASE err 0.12415171 @48000 block 64
+FAIL  Mix 0 clean PHASE err 0.12415171 @48000 block 512
+FAIL  Mix 0 clean PHASE err 0.12419848 @96000 block 1
+FAIL  Mix 0 clean PHASE err 0.12419848 @96000 block 64
+FAIL  Mix 0 clean PHASE err 0.12419848 @96000 block 512
+FAIL  Mix 0 clean TREMOLO err 0.12378240 @44100 block 1
+FAIL  Mix 0 clean TREMOLO err 0.12378240 @44100 block 64
+FAIL  Mix 0 clean TREMOLO err 0.12378240 @44100 block 512
+FAIL  Mix 0 clean TREMOLO err 0.12378901 @48000 block 1
+FAIL  Mix 0 clean TREMOLO err 0.12378901 @48000 block 64
+FAIL  Mix 0 clean TREMOLO err 0.12378901 @48000 block 512
+FAIL  Mix 0 clean TREMOLO err 0.12383243 @96000 block 1
+FAIL  Mix 0 clean TREMOLO err 0.12383243 @96000 block 64
+FAIL  Mix 0 clean TREMOLO err 0.12383243 @96000 block 512
+FAIL  Mix 0 passes the input unchanged (max error < 1e-5) for all 5 modes at 44.1/48/96k, blocks 1/64/512
+PASS  Power off is bit-exact bypass (max error 0.000000000)
+  CHORUS: level change at mix 100 -3.12 dB
+PASS  CHORUS keeps its level within 4 dB at mix 100
+  TAPE: level change at mix 100 -0.00 dB
+PASS  TAPE keeps its level within 4 dB at mix 100
+  WIDEN: level change at mix 100 0.02 dB
+PASS  WIDEN keeps its level within 4 dB at mix 100
+  PHASE: level change at mix 100 -1.73 dB
+PASS  PHASE keeps its level within 4 dB at mix 100
+  TREMOLO: level change at mix 100 -0.95 dB
+PASS  TREMOLO keeps its level within 4 dB at mix 100
+  CHORUS: period spread depth 0 = 0.398059, depth 80 = 0.107053
+FAIL  CHORUS depth moves the pitch (spread grows with depth)
+  TAPE: period spread depth 0 = 0.000000, depth 80 = 0.028246
+PASS  TAPE depth moves the pitch (spread grows with depth)
+PASS  TREMOLO depth 100 swings the level from near zero to full (min 0.000, max 0.327)
+PASS  TREMOLO width 100 pans: left and right levels move against each other (corr 0.26)
+PASS  WIDEN is mono safe (L+R sum equals the input, max error 0.0000000)
+PASS  WIDEN adds side content from a mono input (side/mid power -4.4 dB)
+PASS  SYNC at the 1/4 setting and 120 BPM runs the LFO at 2.000 Hz (expected 2.000)
+PASS  switching mode mid-signal has no click (max sample step 0.0140)
+PASS  no NaN/inf and bounded output across 4 sample rates x 4 block sizes x 5 modes, incl. extreme input
+PASS  mono layout supported
+PASS  state save/load round trip (mode, rate, depth, mix, width, output, sync, power)
+PASS  editor window is 1200 x 519 (ui_chorus)
+PASS  editor window is 1200 x 519 (ui_tape)
+PASS  editor window is 1200 x 519 (ui_widen)
+PASS  editor window is 1200 x 519 (ui_phase)
+PASS  editor window is 1200 x 519 (ui_tremolo)
+PASS  editor window is 1200 x 519 (ui_power_off)
+PASS  editor window is 1200 x 519 (ui_chorus_depth100_rate_hi)
+PASS  editor window is 1200 x 519 (ui_chorus_depth10_rate_lo)
+PASS  editor window is 1200 x 519 (ui_sync_on)
+PASS  editor is resizable
+PASS  editor has a constrainer
+PASS  resize limits 600..2400 wide
+PASS  constrainer keeps the aspect ratio
+PASS  scaled editor paints the full window at width 600
+PASS  scaled editor paints the full window at width 900
+PASS  scaled editor paints the full window at width 1800
+PASS  scaled editor paints the full window at width 2400
+PASS  window size remembered in state
+PASS  remembered size restored on reopen
+FAILURES: 47
