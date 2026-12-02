@@ -1,54 +1,9 @@
 QPED - MOD offline checks
 PASS  host-reported latency is 0 samples (getLatencySamples = 0)
 PASS  tail length 0
-FAIL  Mix 0 clean CHORUS err 0.12445091 @44100 block 1
-FAIL  Mix 0 clean CHORUS err 0.12445091 @44100 block 64
-FAIL  Mix 0 clean CHORUS err 0.12445091 @44100 block 512
-FAIL  Mix 0 clean CHORUS err 0.12445909 @48000 block 1
-FAIL  Mix 0 clean CHORUS err 0.12445909 @48000 block 64
-FAIL  Mix 0 clean CHORUS err 0.12445909 @48000 block 512
-FAIL  Mix 0 clean CHORUS err 0.12450279 @96000 block 1
-FAIL  Mix 0 clean CHORUS err 0.12450279 @96000 block 64
-FAIL  Mix 0 clean CHORUS err 0.12450279 @96000 block 512
-FAIL  Mix 0 clean TAPE err 0.12445091 @44100 block 1
-FAIL  Mix 0 clean TAPE err 0.12445091 @44100 block 64
-FAIL  Mix 0 clean TAPE err 0.12445091 @44100 block 512
-FAIL  Mix 0 clean TAPE err 0.12445909 @48000 block 1
-FAIL  Mix 0 clean TAPE err 0.12445909 @48000 block 64
-FAIL  Mix 0 clean TAPE err 0.12445909 @48000 block 512
-FAIL  Mix 0 clean TAPE err 0.12450279 @96000 block 1
-FAIL  Mix 0 clean TAPE err 0.12450279 @96000 block 64
-FAIL  Mix 0 clean TAPE err 0.12450279 @96000 block 512
-FAIL  Mix 0 clean WIDEN err 0.12367485 @44100 block 1
-FAIL  Mix 0 clean WIDEN err 0.12367485 @44100 block 64
-FAIL  Mix 0 clean WIDEN err 0.12367485 @44100 block 512
-FAIL  Mix 0 clean WIDEN err 0.12368122 @48000 block 1
-FAIL  Mix 0 clean WIDEN err 0.12368122 @48000 block 64
-FAIL  Mix 0 clean WIDEN err 0.12368122 @48000 block 512
-FAIL  Mix 0 clean WIDEN err 0.12372465 @96000 block 1
-FAIL  Mix 0 clean WIDEN err 0.12372465 @96000 block 64
-FAIL  Mix 0 clean WIDEN err 0.12372465 @96000 block 512
-FAIL  Mix 0 clean PHASE err 0.12414552 @44100 block 1
-FAIL  Mix 0 clean PHASE err 0.12414552 @44100 block 64
-FAIL  Mix 0 clean PHASE err 0.12414552 @44100 block 512
-FAIL  Mix 0 clean PHASE err 0.12415171 @48000 block 1
-FAIL  Mix 0 clean PHASE err 0.12415171 @48000 block 64
-FAIL  Mix 0 clean PHASE err 0.12415171 @48000 block 512
-FAIL  Mix 0 clean PHASE err 0.12419848 @96000 block 1
-FAIL  Mix 0 clean PHASE err 0.12419848 @96000 block 64
-FAIL  Mix 0 clean PHASE err 0.12419848 @96000 block 512
-FAIL  Mix 0 clean TREMOLO err 0.12378240 @44100 block 1
-FAIL  Mix 0 clean TREMOLO err 0.12378240 @44100 block 64
-FAIL  Mix 0 clean TREMOLO err 0.12378240 @44100 block 512
-FAIL  Mix 0 clean TREMOLO err 0.12378901 @48000 block 1
-FAIL  Mix 0 clean TREMOLO err 0.12378901 @48000 block 64
-FAIL  Mix 0 clean TREMOLO err 0.12378901 @48000 block 512
-FAIL  Mix 0 clean TREMOLO err 0.12383243 @96000 block 1
-FAIL  Mix 0 clean TREMOLO err 0.12383243 @96000 block 64
-FAIL  Mix 0 clean TREMOLO err 0.12383243 @96000 block 512
-FAIL  Mix 0 passes the input unchanged (max error < 1e-5) for all 5 modes at 44.1/48/96k, blocks 1/64/512
+PASS  Mix 0 passes the input unchanged (max error < 1e-5) for all 5 modes at 44.1/48/96k, blocks 1/64/512
 PASS  Power off is bit-exact bypass (max error 0.000000000)
-  CHORUS: level change at mix 100 -3.12 dB
+  CHORUS: level change at mix 100 -2.93 dB
 PASS  CHORUS keeps its level within 4 dB at mix 100
   TAPE: level change at mix 100 -0.00 dB
 PASS  TAPE keeps its level within 4 dB at mix 100
@@ -58,9 +13,9 @@ PASS  WIDEN keeps its level within 4 dB at mix 100
 PASS  PHASE keeps its level within 4 dB at mix 100
   TREMOLO: level change at mix 100 -0.95 dB
 PASS  TREMOLO keeps its level within 4 dB at mix 100
-  CHORUS: period spread depth 0 = 0.398059, depth 80 = 0.107053
-FAIL  CHORUS depth moves the pitch (spread grows with depth)
-  TAPE: period spread depth 0 = 0.000000, depth 80 = 0.028246
+  CHORUS: period spread depth 0 = 0.000004, depth 80 = 0.104637
+PASS  CHORUS depth moves the pitch (spread grows with depth)
+  TAPE: period spread depth 0 = 0.000004, depth 80 = 0.028243
 PASS  TAPE depth moves the pitch (spread grows with depth)
 PASS  TREMOLO depth 100 swings the level from near zero to full (min 0.000, max 0.327)
 PASS  TREMOLO width 100 pans: left and right levels move against each other (corr 0.26)
@@ -90,4 +45,4 @@ PASS  scaled editor paints the full window at width 1800
 PASS  scaled editor paints the full window at width 2400
 PASS  window size remembered in state
 PASS  remembered size restored on reopen
-FAILURES: 47
+ALL PASS

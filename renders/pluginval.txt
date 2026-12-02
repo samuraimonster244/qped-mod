@@ -1,6 +1,6 @@
 pluginval: D:\a\qped-mod\qped-mod\src\pv\pluginval.exe  plugin: D:\a\qped-mod\qped-mod\src\build\QpedMod_artefacts\Release\VST3\QPED - MOD.vst3
 Started validating: D:\a\qped-mod\qped-mod\src\build\QpedMod_artefacts\Release\VST3\QPED - MOD.vst3
-Random seed: 0x19bcaf0
+Random seed: 0x406753e
 Validation started
 Strictness level: 5
 -----------------------------------------------------------------
