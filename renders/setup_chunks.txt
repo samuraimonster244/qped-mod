@@ -1,6 +1,6 @@
-installer bytes: 4279308, chunks: 3, chunk bytes: 1572864, width: 1024
+installer bytes: 4279609, chunks: 3, chunk bytes: 1572864, width: 1024
 
 Algorithm       Hash                                                                   Path
 ---------       ----                                                                   ----
-SHA256          915D8B4431BC9594A1ACC0ED6D6F00300C12CF636919A1E0684FB28E6DA2CEE8       D:\a\qped-mod\qped-mod\src\dist\?
+SHA256          3F0C8C4EA6F685F9D9A7F9D4EF29F3192630E5646814020DF22CCCC62B6BE2E6       D:\a\qped-mod\qped-mod\src\dist\?
 
