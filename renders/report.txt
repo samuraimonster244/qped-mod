@@ -45,28 +45,28 @@ PASS  scaled editor paints the full window at width 1800
 PASS  scaled editor paints the full window at width 2400
 PASS  window size remembered in state
 PASS  remembered size restored on reopen
-PERF audio  block 64 CHORUS: 10 s of stereo audio in 85.0 ms = 0.850 % of one core
-PERF audio  block 64 TAPE: 10 s of stereo audio in 93.6 ms = 0.936 % of one core
-PERF audio  block 64 WIDEN: 10 s of stereo audio in 43.7 ms = 0.437 % of one core
-PERF audio  block 64 PHASE: 10 s of stereo audio in 67.1 ms = 0.671 % of one core
-PERF audio  block 64 TREMOLO: 10 s of stereo audio in 73.0 ms = 0.730 % of one core
-PERF audio  block 512 CHORUS: 10 s of stereo audio in 82.5 ms = 0.825 % of one core
-PERF audio  block 512 TAPE: 10 s of stereo audio in 92.4 ms = 0.924 % of one core
-PERF audio  block 512 WIDEN: 10 s of stereo audio in 43.2 ms = 0.432 % of one core
-PERF audio  block 512 PHASE: 10 s of stereo audio in 64.3 ms = 0.643 % of one core
-PERF audio  block 512 TREMOLO: 10 s of stereo audio in 64.9 ms = 0.649 % of one core
-PERF editor open + close: 0.1 ms each (GUI thread stall per open)
-PERF editor animation frame painted into a preallocated backing store (host-window equivalent) at width 1200: 20.13 ms
-PERF breakdown at width 1200: scr.clear 1.26 ms; glow stroke 0.06 ms; wave strokes 5.27 ms; dot mask 0.37 ms; wl blit 0.20 ms; meters 0.27 ms; text readouts 0.05 ms; scanlines 0.06 ms; warp 5.63 ms; glass blit 0.41 ms; 
-PERF editor animation frame (screen area only, what the 20 Hz timer repaints) at width 1200: 22.59 ms, at 20 fps = 45.2 % of one core (GUI thread)
-PERF editor full repaint at width 1200: 21.73 ms per frame, at 30 fps = 65.2 % of one core (GUI thread)
-PERF editor animation frame painted into a preallocated backing store (host-window equivalent) at width 1888: 22.60 ms
-PERF breakdown at width 1888: scr.clear 1.39 ms; glow stroke 0.06 ms; wave strokes 5.22 ms; dot mask 0.37 ms; wl blit 0.21 ms; meters 0.27 ms; text readouts 0.05 ms; scanlines 0.06 ms; warp 5.70 ms; glass blit 0.41 ms; 
-PERF editor animation frame (screen area only, what the 20 Hz timer repaints) at width 1888: 23.50 ms, at 20 fps = 47.0 % of one core (GUI thread)
-PERF editor full repaint at width 1888: 24.77 ms per frame, at 30 fps = 74.3 % of one core (GUI thread)
-PERF editor animation frame painted into a preallocated backing store (host-window equivalent) at width 2400: 27.13 ms
-PERF breakdown at width 2400: scr.clear 1.43 ms; glow stroke 0.06 ms; wave strokes 5.39 ms; dot mask 0.38 ms; wl blit 0.21 ms; meters 0.27 ms; text readouts 0.05 ms; scanlines 0.06 ms; warp 5.76 ms; glass blit 0.41 ms; 
-PERF editor animation frame (screen area only, what the 20 Hz timer repaints) at width 2400: 32.96 ms, at 20 fps = 65.9 % of one core (GUI thread)
-PERF editor full repaint at width 2400: 30.40 ms per frame, at 30 fps = 91.2 % of one core (GUI thread)
-PERF 4 MOD editors open at 1200 px: 169.8 ms for one frame of all four, at 30 fps = 509.5 % of one core
+PERF audio  block 64 CHORUS: 10 s of stereo audio in 92.4 ms = 0.924 % of one core
+PERF audio  block 64 TAPE: 10 s of stereo audio in 97.5 ms = 0.975 % of one core
+PERF audio  block 64 WIDEN: 10 s of stereo audio in 41.0 ms = 0.410 % of one core
+PERF audio  block 64 PHASE: 10 s of stereo audio in 66.0 ms = 0.660 % of one core
+PERF audio  block 64 TREMOLO: 10 s of stereo audio in 55.4 ms = 0.554 % of one core
+PERF audio  block 512 CHORUS: 10 s of stereo audio in 59.1 ms = 0.591 % of one core
+PERF audio  block 512 TAPE: 10 s of stereo audio in 73.1 ms = 0.731 % of one core
+PERF audio  block 512 WIDEN: 10 s of stereo audio in 24.5 ms = 0.245 % of one core
+PERF audio  block 512 PHASE: 10 s of stereo audio in 57.3 ms = 0.573 % of one core
+PERF audio  block 512 TREMOLO: 10 s of stereo audio in 48.3 ms = 0.483 % of one core
+PERF editor open + close: 0.0 ms each (GUI thread stall per open)
+PERF editor animation frame painted into a preallocated backing store (host-window equivalent) at width 1200: 11.07 ms
+PERF breakdown at width 1200: scr.clear 0.62 ms; glow stroke 0.05 ms; wave strokes 3.90 ms; dot mask 0.17 ms; wl blit 0.00 ms; meters 1.11 ms; text readouts 0.05 ms; scanlines 0.54 ms; warp 2.42 ms; glass blit 0.14 ms; 
+PERF editor animation frame (screen area only, what the 12 Hz timer repaints) at width 1200: 15.02 ms, at 12 fps = 18.0 % of one core (GUI thread)
+PERF editor full repaint at width 1200: 12.22 ms per frame, at 30 fps = 36.7 % of one core (GUI thread)
+PERF editor animation frame painted into a preallocated backing store (host-window equivalent) at width 1888: 23.05 ms
+PERF breakdown at width 1888: scr.clear 1.16 ms; glow stroke 0.06 ms; wave strokes 6.51 ms; dot mask 0.35 ms; wl blit 0.00 ms; meters 2.05 ms; text readouts 0.06 ms; scanlines 0.06 ms; warp 5.65 ms; glass blit 0.31 ms; 
+PERF editor animation frame (screen area only, what the 12 Hz timer repaints) at width 1888: 22.10 ms, at 12 fps = 26.5 % of one core (GUI thread)
+PERF editor full repaint at width 1888: 23.69 ms per frame, at 30 fps = 71.1 % of one core (GUI thread)
+PERF editor animation frame painted into a preallocated backing store (host-window equivalent) at width 2400: 32.55 ms
+PERF breakdown at width 2400: scr.clear 1.66 ms; glow stroke 0.06 ms; wave strokes 8.45 ms; dot mask 0.57 ms; wl blit 0.00 ms; meters 2.80 ms; text readouts 0.05 ms; scanlines 0.62 ms; warp 8.93 ms; glass blit 0.66 ms; 
+PERF editor animation frame (screen area only, what the 12 Hz timer repaints) at width 2400: 37.75 ms, at 12 fps = 45.3 % of one core (GUI thread)
+PERF editor full repaint at width 2400: 36.23 ms per frame, at 30 fps = 108.7 % of one core (GUI thread)  ** longer than the 33 ms timer period **
+PERF 4 MOD editors open at 1200 px: 114.5 ms for one frame of all four, at 30 fps = 343.6 % of one core
 ALL PASS
